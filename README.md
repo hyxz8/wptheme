@@ -11,7 +11,7 @@
 ## 🎨 推荐主题与服务
 
 ### 1. **雨云服务器**
-- **官网**: [https://www.rainyun.cc](https://www.rainyun.cc/?ref=MjM1MjI=)
+- **官网**: [https://www.rainyun.cc](https://www.rainyun.com/?ref=MjM1MjI=)
 - **简介**: 稳定低价高性价比的云服务商
 - **适用场景**: WordPress 网站托管、云服务器
 
